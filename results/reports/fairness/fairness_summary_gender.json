@@ -1,0 +1,10 @@
+{
+  "attribute": "gender",
+  "accuracy_gap": 0.10000000000000003,
+  "f1_macro_gap": 0.12921919152636036,
+  "demographic_parity_max_gap": 0.3416666666666666,
+  "equalized_odds_tpr_gap_mean": 0.203125,
+  "equalized_odds_fpr_gap_mean": 0.08653846153846154,
+  "mitigation_recommended": true,
+  "threshold": 0.05
+}

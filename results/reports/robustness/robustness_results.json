@@ -1,0 +1,37 @@
+[
+  {
+    "condition": "clean",
+    "snr_db": null,
+    "accuracy": 0.38333333333333336,
+    "f1_macro": 0.32982627373327367
+  },
+  {
+    "condition": "noise_0dB",
+    "snr_db": 0,
+    "accuracy": 0.38333333333333336,
+    "f1_macro": 0.32627313828155013
+  },
+  {
+    "condition": "noise_5dB",
+    "snr_db": 5,
+    "accuracy": 0.42777777777777776,
+    "f1_macro": 0.36570110736602335
+  },
+  {
+    "condition": "noise_10dB",
+    "snr_db": 10,
+    "accuracy": 0.4166666666666667,
+    "f1_macro": 0.35435090702947847
+  },
+  {
+    "condition": "noise_20dB",
+    "snr_db": 20,
+    "accuracy": 0.45,
+    "f1_macro": 0.40021851326282476
+  },
+  {
+    "condition": "telephone_8kHz",
+    "accuracy": 0.28888888888888886,
+    "f1_macro": 0.21966216390431487
+  }
+]
